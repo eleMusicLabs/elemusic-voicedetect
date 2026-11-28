@@ -48,7 +48,7 @@ with torch.no_grad():
 | Recall on `>= -8 dB` & solo vocals | `93.21%` (`80.0%` across all SNRs down to `-22 dB`) |
 | False positive rate on solo hard leads (sax, flute, violin, synth) | `0.0000` (`0 / 46` test, `0 / 52` val, `0 / 4` out-of-sample masters) |
 | Speech-under-music detection (`-10 dB` and `-20 dB` under piano & synthwave) | `100%` (`voice_max = 0.966 - 0.994`) |
-| `model.safetensors` SHA-256 | `0abc38a9defe69b2bf9d4aa16f012ef70a4b06171b4a3fd70229c8972e24ec9c` |
+| `model.safetensors` SHA-256 | `3eec60ae739c4ab8efc53d91644b0fb6d0bbc964f23733c30e39e2f72b197661` |
 
 ## Limitations & Input Assumptions
 

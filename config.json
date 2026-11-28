@@ -3,8 +3,8 @@
   "model": "elemusic-voicedetect-v1",
   "architecture": "ElemusicVoiceDetectV1 (2D ResSE + Attentive Multi-Scale Temporal Pooling)",
   "license": "Apache-2.0",
-  "model_sha256": "0abc38a9defe69b2bf9d4aa16f012ef70a4b06171b4a3fd70229c8972e24ec9c",
-  "model_bytes": 6687524,
+  "model_sha256": "3eec60ae739c4ab8efc53d91644b0fb6d0bbc964f23733c30e39e2f72b197661",
+  "model_bytes": 6687436,
   "params": 1664323,
   "audio": {
     "sample_rate": 16000,

@@ -8,9 +8,9 @@
   "device": "mps",
   "seed": 20261124,
   "model_file": "model.safetensors",
-  "model_sha256": "0abc38a9defe69b2bf9d4aa16f012ef70a4b06171b4a3fd70229c8972e24ec9c",
-  "model_bytes": 6687524,
-  "config_sha256": "043998923ff97fac0d7e0ecc819b8d8285479cbf63cfb38125b7e2a361a9493d",
+  "model_sha256": "3eec60ae739c4ab8efc53d91644b0fb6d0bbc964f23733c30e39e2f72b197661",
+  "model_bytes": 6687436,
+  "config_sha256": "dc130eccfc288029ffe1c11506df9868b4a56f2d31f071ca25722e722147fa2b",
   "params": 1664323,
   "training_data_provenance": {
     "audioset_used": false,
