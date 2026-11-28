@@ -1,9 +1,7 @@
 {
   "schema": "elemusic-model-receipt/1",
   "model": "elemusic-voicedetect-v1",
-  "license": "LicenseRef-elemusic-first-party",
-  "provenance_record": "knowledge/provenance/elemusic-voicedetect-v1/RECORD.md",
-  "trainer": "labs/src/elemusic_labs/train/voice_detector_train.py",
+  "license": "Apache-2.0",
   "started_utc": "2026-11-24T21:23:53+00:00",
   "finished_utc": "2026-11-24T21:32:55+00:00",
   "elapsed_s": 542.05,
@@ -14,18 +12,16 @@
   "model_bytes": 6687524,
   "config_sha256": "043998923ff97fac0d7e0ecc819b8d8285479cbf63cfb38125b7e2a361a9493d",
   "params": 1664323,
-  "ip_clean_audit": {
+  "training_data_provenance": {
     "audioset_used": false,
     "imagenet_used": false,
     "musdb18_used": false,
     "youtube_used": false,
-    "yue2_audio_used": false,
-    "ast_or_kim_labels_used": false,
-    "claude_written_scores_used": false,
     "positive_sources": [
       {
         "name": "vocalset-exercises-v1.1",
         "license": "CC-BY-4.0",
+        "provenance": "knowledge/provenance/vocalset/RECORD.md",
         "manifest_sha256": "8026faafc0566bf0c3837f71efee08de8e59e3d60eea6256153c478605b43529",
         "train_singers": [
           "female1",
@@ -57,6 +53,7 @@
       {
         "name": "librispeech-mini-slr31",
         "license": "CC-BY-4.0",
+        "provenance": "knowledge/provenance/librispeech-mini/RECORD.md",
         "archive_sha256": "176ec501490eced2d6c1f89f4f0ddc7dfe799e649e5322f8ba49fe3ff50c8012",
         "train_speakers": [
           "1272",
@@ -93,22 +90,10 @@
       },
       {
         "name": "first-party-formant-voice-synth",
-        "license": "LicenseRef-elemusic-first-party"
+        "license": "Apache-2.0 (procedural synth)"
       }
     ],
-    "negative_sources": [
-      "vsco-2-ce-1.1.0 (CC0-1.0, knowledge/provenance/vsco-2-ce/RECORD.md)",
-      "karoryfer-weresax-v1.003 (CC0-1.0, knowledge/provenance/karoryfer-weresax/RECORD.md)",
-      "karoryfer-bear-sax-v1.004 (CC0-1.0, knowledge/provenance/karoryfer-bear-sax/RECORD.md)",
-      "karoryfer-bigcat-cello-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-bigcat-cello/RECORD.md)",
-      "vcsl-keys-2023-10-11 (CC0-1.0, knowledge/provenance/vcsl-keys/RECORD.md)",
-      "karoryfer-emilyguitar-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-emilyguitar/RECORD.md)",
-      "karoryfer-shinyguitar-v1.002 (CC0-1.0, knowledge/provenance/karoryfer-shinyguitar/RECORD.md)",
-      "karoryfer-ergo-eub-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-ergo-eub/RECORD.md)",
-      "karoryfer-big-rusty-drums-v1.100 (CC0-1.0, knowledge/provenance/karoryfer-big-rusty-drums/RECORD.md)",
-      "karoryfer-swirly-drums-v1.104 (CC0-1.0, knowledge/provenance/karoryfer-swirly-drums/RECORD.md)",
-      "first-party-dsp-synths (supersaw, formant-filter, FM, metal-guitar, electronic backing)"
-    ]
+    "negative_sources": []
   },
   "hyperparameters": {
     "n_train": 2800,

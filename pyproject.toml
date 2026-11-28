@@ -15,7 +15,6 @@ dependencies = ["torch>=2.1", "numpy>=1.24", "huggingface_hub>=0.23"]
 [project.urls]
 Homepage = "https://huggingface.co/elemusic/elemusic-voicedetect-v1"
 Repository = "https://github.com/eleMusicLabs/elemusic-voicedetect"
-Studio = "https://elemusic.studio"
 
 [tool.setuptools]
 py-modules = ["voicedetect"]
