@@ -1,0 +1,655 @@
+{
+  "schema": "elemusic-model-receipt/1",
+  "model": "elemusic-voicedetect-v1",
+  "license": "LicenseRef-elemusic-first-party",
+  "provenance_record": "knowledge/provenance/elemusic-voicedetect-v1/RECORD.md",
+  "trainer": "labs/src/elemusic_labs/train/voice_detector_train.py",
+  "started_utc": "2026-11-24T21:23:53+00:00",
+  "finished_utc": "2026-11-24T21:32:55+00:00",
+  "elapsed_s": 542.05,
+  "device": "mps",
+  "seed": 20261124,
+  "model_file": "model.safetensors",
+  "model_sha256": "0abc38a9defe69b2bf9d4aa16f012ef70a4b06171b4a3fd70229c8972e24ec9c",
+  "model_bytes": 6687524,
+  "config_sha256": "043998923ff97fac0d7e0ecc819b8d8285479cbf63cfb38125b7e2a361a9493d",
+  "params": 1664323,
+  "ip_clean_audit": {
+    "audioset_used": false,
+    "imagenet_used": false,
+    "musdb18_used": false,
+    "youtube_used": false,
+    "yue2_audio_used": false,
+    "ast_or_kim_labels_used": false,
+    "claude_written_scores_used": false,
+    "positive_sources": [
+      {
+        "name": "vocalset-exercises-v1.1",
+        "license": "CC-BY-4.0",
+        "manifest_sha256": "8026faafc0566bf0c3837f71efee08de8e59e3d60eea6256153c478605b43529",
+        "train_singers": [
+          "female1",
+          "female2",
+          "female3",
+          "female4",
+          "female5",
+          "female6",
+          "female7",
+          "male1",
+          "male2",
+          "male3",
+          "male4",
+          "male5",
+          "male6",
+          "male7"
+        ],
+        "val_singers": [
+          "female8",
+          "male8",
+          "male9"
+        ],
+        "test_singers": [
+          "female9",
+          "male10",
+          "male11"
+        ]
+      },
+      {
+        "name": "librispeech-mini-slr31",
+        "license": "CC-BY-4.0",
+        "archive_sha256": "176ec501490eced2d6c1f89f4f0ddc7dfe799e649e5322f8ba49fe3ff50c8012",
+        "train_speakers": [
+          "1272",
+          "1462",
+          "174",
+          "1988",
+          "1993",
+          "2035",
+          "2412",
+          "2428",
+          "251",
+          "2803",
+          "3000",
+          "3536",
+          "3576",
+          "3752",
+          "5338",
+          "5694",
+          "5895",
+          "6241"
+        ],
+        "val_speakers": [
+          "6295",
+          "6319",
+          "777",
+          "7850"
+        ],
+        "test_speakers": [
+          "7976",
+          "8297",
+          "84",
+          "8842"
+        ]
+      },
+      {
+        "name": "first-party-formant-voice-synth",
+        "license": "LicenseRef-elemusic-first-party"
+      }
+    ],
+    "negative_sources": [
+      "vsco-2-ce-1.1.0 (CC0-1.0, knowledge/provenance/vsco-2-ce/RECORD.md)",
+      "karoryfer-weresax-v1.003 (CC0-1.0, knowledge/provenance/karoryfer-weresax/RECORD.md)",
+      "karoryfer-bear-sax-v1.004 (CC0-1.0, knowledge/provenance/karoryfer-bear-sax/RECORD.md)",
+      "karoryfer-bigcat-cello-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-bigcat-cello/RECORD.md)",
+      "vcsl-keys-2023-10-11 (CC0-1.0, knowledge/provenance/vcsl-keys/RECORD.md)",
+      "karoryfer-emilyguitar-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-emilyguitar/RECORD.md)",
+      "karoryfer-shinyguitar-v1.002 (CC0-1.0, knowledge/provenance/karoryfer-shinyguitar/RECORD.md)",
+      "karoryfer-ergo-eub-v1.001 (CC0-1.0, knowledge/provenance/karoryfer-ergo-eub/RECORD.md)",
+      "karoryfer-big-rusty-drums-v1.100 (CC0-1.0, knowledge/provenance/karoryfer-big-rusty-drums/RECORD.md)",
+      "karoryfer-swirly-drums-v1.104 (CC0-1.0, knowledge/provenance/karoryfer-swirly-drums/RECORD.md)",
+      "first-party-dsp-synths (supersaw, formant-filter, FM, metal-guitar, electronic backing)"
+    ]
+  },
+  "hyperparameters": {
+    "n_train": 2800,
+    "n_val": 500,
+    "n_test": 500,
+    "epochs": 28,
+    "batch_size": 64,
+    "lr": 0.0015,
+    "snr_range_db": [
+      -22.0,
+      8.0
+    ]
+  },
+  "metrics": {
+    "train": {
+      "n": 2800,
+      "threshold": 0.63,
+      "roc_auc": 0.96,
+      "pr_auc": 0.96615,
+      "accuracy": 0.8925,
+      "precision": 0.9685,
+      "recall": 0.8114,
+      "f1": 0.883,
+      "fpr": 0.0264,
+      "speech_vs_sing_acc": 0.9164,
+      "confusion": {
+        "tp": 1136,
+        "tn": 1363,
+        "fp": 37,
+        "fn": 264
+      },
+      "neg_fpr_by_kind": {
+        "hard_lead_ensemble": {
+          "n": 479,
+          "fp": 9,
+          "fpr": 0.0188,
+          "max_prob": 0.9764
+        },
+        "solo_hard_lead": {
+          "n": 304,
+          "fp": 1,
+          "fpr": 0.0033,
+          "max_prob": 0.7667
+        },
+        "synth_hard_lead": {
+          "n": 344,
+          "fp": 12,
+          "fpr": 0.0349,
+          "max_prob": 0.8934
+        },
+        "full_backing": {
+          "n": 203,
+          "fp": 15,
+          "fpr": 0.0739,
+          "max_prob": 0.9729
+        },
+        "silence_or_noise": {
+          "n": 70,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.0793
+        }
+      },
+      "pos_recall_by_snr": {
+        "solo": {
+          "n": 254,
+          "tp": 244,
+          "recall": 0.9606,
+          "mean_prob": 0.9533
+        },
+        "snr_+0_to_+8dB": {
+          "n": 325,
+          "tp": 306,
+          "recall": 0.9415,
+          "mean_prob": 0.9282
+        },
+        "snr_-8_to_0dB": {
+          "n": 282,
+          "tp": 247,
+          "recall": 0.8759,
+          "mean_prob": 0.8631
+        },
+        "snr_-15_to_-8dB": {
+          "n": 255,
+          "tp": 191,
+          "recall": 0.749,
+          "mean_prob": 0.7427
+        },
+        "snr_-22_to_-15dB": {
+          "n": 284,
+          "tp": 148,
+          "recall": 0.5211,
+          "mean_prob": 0.5648
+        }
+      }
+    },
+    "val": {
+      "n": 500,
+      "threshold": 0.63,
+      "roc_auc": 0.95534,
+      "pr_auc": 0.96322,
+      "accuracy": 0.878,
+      "precision": 0.9701,
+      "recall": 0.78,
+      "f1": 0.8647,
+      "fpr": 0.024,
+      "speech_vs_sing_acc": 0.88,
+      "confusion": {
+        "tp": 195,
+        "tn": 244,
+        "fp": 6,
+        "fn": 55
+      },
+      "neg_fpr_by_kind": {
+        "hard_lead_ensemble": {
+          "n": 88,
+          "fp": 2,
+          "fpr": 0.0227,
+          "max_prob": 0.9234
+        },
+        "solo_hard_lead": {
+          "n": 52,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.4229
+        },
+        "synth_hard_lead": {
+          "n": 57,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.6229
+        },
+        "full_backing": {
+          "n": 41,
+          "fp": 4,
+          "fpr": 0.0976,
+          "max_prob": 0.8121
+        },
+        "silence_or_noise": {
+          "n": 12,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.0528
+        }
+      },
+      "pos_recall_by_snr": {
+        "solo": {
+          "n": 45,
+          "tp": 41,
+          "recall": 0.9111,
+          "mean_prob": 0.896
+        },
+        "snr_+0_to_+8dB": {
+          "n": 50,
+          "tp": 50,
+          "recall": 1.0,
+          "mean_prob": 0.9719
+        },
+        "snr_-8_to_0dB": {
+          "n": 58,
+          "tp": 54,
+          "recall": 0.931,
+          "mean_prob": 0.8998
+        },
+        "snr_-15_to_-8dB": {
+          "n": 48,
+          "tp": 29,
+          "recall": 0.6042,
+          "mean_prob": 0.6784
+        },
+        "snr_-22_to_-15dB": {
+          "n": 49,
+          "tp": 21,
+          "recall": 0.4286,
+          "mean_prob": 0.4888
+        }
+      }
+    },
+    "test": {
+      "n": 500,
+      "threshold": 0.63,
+      "roc_auc": 0.9467,
+      "pr_auc": 0.96003,
+      "accuracy": 0.888,
+      "precision": 0.9709,
+      "recall": 0.8,
+      "f1": 0.8772,
+      "fpr": 0.024,
+      "speech_vs_sing_acc": 0.824,
+      "confusion": {
+        "tp": 200,
+        "tn": 244,
+        "fp": 6,
+        "fn": 50
+      },
+      "neg_fpr_by_kind": {
+        "hard_lead_ensemble": {
+          "n": 87,
+          "fp": 3,
+          "fpr": 0.0345,
+          "max_prob": 0.8681
+        },
+        "solo_hard_lead": {
+          "n": 46,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.4814
+        },
+        "synth_hard_lead": {
+          "n": 60,
+          "fp": 2,
+          "fpr": 0.0333,
+          "max_prob": 0.8898
+        },
+        "full_backing": {
+          "n": 47,
+          "fp": 1,
+          "fpr": 0.0213,
+          "max_prob": 0.6765
+        },
+        "silence_or_noise": {
+          "n": 10,
+          "fp": 0,
+          "fpr": 0.0,
+          "max_prob": 0.0489
+        }
+      },
+      "pos_recall_by_snr": {
+        "solo": {
+          "n": 44,
+          "tp": 41,
+          "recall": 0.9318,
+          "mean_prob": 0.9378
+        },
+        "snr_+0_to_+8dB": {
+          "n": 59,
+          "tp": 56,
+          "recall": 0.9492,
+          "mean_prob": 0.931
+        },
+        "snr_-8_to_0dB": {
+          "n": 59,
+          "tp": 54,
+          "recall": 0.9153,
+          "mean_prob": 0.8798
+        },
+        "snr_-15_to_-8dB": {
+          "n": 49,
+          "tp": 30,
+          "recall": 0.6122,
+          "mean_prob": 0.6431
+        },
+        "snr_-22_to_-15dB": {
+          "n": 39,
+          "tp": 19,
+          "recall": 0.4872,
+          "mean_prob": 0.54
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.42198,
+      "val_roc_auc": 0.91714,
+      "val_pr_auc": 0.92778,
+      "val_acc": 0.822,
+      "val_rec": 0.776,
+      "val_fpr": 0.132,
+      "val_type_acc": 0.512
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.35485,
+      "val_roc_auc": 0.93432,
+      "val_pr_auc": 0.94458,
+      "val_acc": 0.872,
+      "val_rec": 0.832,
+      "val_fpr": 0.088,
+      "val_type_acc": 0.78
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.32571,
+      "val_roc_auc": 0.94573,
+      "val_pr_auc": 0.9531,
+      "val_acc": 0.848,
+      "val_rec": 0.784,
+      "val_fpr": 0.088,
+      "val_type_acc": 0.652
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.29854,
+      "val_roc_auc": 0.89915,
+      "val_pr_auc": 0.91723,
+      "val_acc": 0.766,
+      "val_rec": 0.56,
+      "val_fpr": 0.028,
+      "val_type_acc": 0.864
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2837,
+      "val_roc_auc": 0.95534,
+      "val_pr_auc": 0.96322,
+      "val_acc": 0.884,
+      "val_rec": 0.808,
+      "val_fpr": 0.04,
+      "val_type_acc": 0.88
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.27557,
+      "val_roc_auc": 0.9521,
+      "val_pr_auc": 0.96206,
+      "val_acc": 0.884,
+      "val_rec": 0.804,
+      "val_fpr": 0.036,
+      "val_type_acc": 0.876
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2603,
+      "val_roc_auc": 0.94262,
+      "val_pr_auc": 0.95516,
+      "val_acc": 0.878,
+      "val_rec": 0.8,
+      "val_fpr": 0.044,
+      "val_type_acc": 0.884
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.25922,
+      "val_roc_auc": 0.95358,
+      "val_pr_auc": 0.96081,
+      "val_acc": 0.894,
+      "val_rec": 0.852,
+      "val_fpr": 0.064,
+      "val_type_acc": 0.872
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.24425,
+      "val_roc_auc": 0.92512,
+      "val_pr_auc": 0.9427,
+      "val_acc": 0.884,
+      "val_rec": 0.848,
+      "val_fpr": 0.08,
+      "val_type_acc": 0.868
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.23279,
+      "val_roc_auc": 0.95525,
+      "val_pr_auc": 0.96219,
+      "val_acc": 0.908,
+      "val_rec": 0.868,
+      "val_fpr": 0.052,
+      "val_type_acc": 0.896
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.22296,
+      "val_roc_auc": 0.93555,
+      "val_pr_auc": 0.95116,
+      "val_acc": 0.886,
+      "val_rec": 0.844,
+      "val_fpr": 0.072,
+      "val_type_acc": 0.88
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.21581,
+      "val_roc_auc": 0.94557,
+      "val_pr_auc": 0.95759,
+      "val_acc": 0.88,
+      "val_rec": 0.824,
+      "val_fpr": 0.064,
+      "val_type_acc": 0.892
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.20462,
+      "val_roc_auc": 0.94227,
+      "val_pr_auc": 0.95669,
+      "val_acc": 0.89,
+      "val_rec": 0.852,
+      "val_fpr": 0.072,
+      "val_type_acc": 0.868
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.19924,
+      "val_roc_auc": 0.94365,
+      "val_pr_auc": 0.95003,
+      "val_acc": 0.888,
+      "val_rec": 0.848,
+      "val_fpr": 0.072,
+      "val_type_acc": 0.88
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.19172,
+      "val_roc_auc": 0.93395,
+      "val_pr_auc": 0.94617,
+      "val_acc": 0.868,
+      "val_rec": 0.8,
+      "val_fpr": 0.064,
+      "val_type_acc": 0.884
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.17119,
+      "val_roc_auc": 0.94411,
+      "val_pr_auc": 0.94719,
+      "val_acc": 0.88,
+      "val_rec": 0.852,
+      "val_fpr": 0.092,
+      "val_type_acc": 0.892
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.17636,
+      "val_roc_auc": 0.94053,
+      "val_pr_auc": 0.94549,
+      "val_acc": 0.892,
+      "val_rec": 0.824,
+      "val_fpr": 0.04,
+      "val_type_acc": 0.876
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.16267,
+      "val_roc_auc": 0.9379,
+      "val_pr_auc": 0.94815,
+      "val_acc": 0.89,
+      "val_rec": 0.848,
+      "val_fpr": 0.068,
+      "val_type_acc": 0.88
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.15328,
+      "val_roc_auc": 0.9427,
+      "val_pr_auc": 0.95267,
+      "val_acc": 0.898,
+      "val_rec": 0.844,
+      "val_fpr": 0.048,
+      "val_type_acc": 0.888
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.14631,
+      "val_roc_auc": 0.93086,
+      "val_pr_auc": 0.94406,
+      "val_acc": 0.88,
+      "val_rec": 0.836,
+      "val_fpr": 0.076,
+      "val_type_acc": 0.864
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.13776,
+      "val_roc_auc": 0.94211,
+      "val_pr_auc": 0.95354,
+      "val_acc": 0.898,
+      "val_rec": 0.856,
+      "val_fpr": 0.06,
+      "val_type_acc": 0.868
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.12967,
+      "val_roc_auc": 0.93846,
+      "val_pr_auc": 0.94797,
+      "val_acc": 0.878,
+      "val_rec": 0.852,
+      "val_fpr": 0.096,
+      "val_type_acc": 0.888
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.12772,
+      "val_roc_auc": 0.94442,
+      "val_pr_auc": 0.95058,
+      "val_acc": 0.886,
+      "val_rec": 0.852,
+      "val_fpr": 0.08,
+      "val_type_acc": 0.888
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.12217,
+      "val_roc_auc": 0.94549,
+      "val_pr_auc": 0.95293,
+      "val_acc": 0.886,
+      "val_rec": 0.852,
+      "val_fpr": 0.08,
+      "val_type_acc": 0.884
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.12014,
+      "val_roc_auc": 0.94936,
+      "val_pr_auc": 0.95434,
+      "val_acc": 0.884,
+      "val_rec": 0.852,
+      "val_fpr": 0.084,
+      "val_type_acc": 0.892
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.11566,
+      "val_roc_auc": 0.94826,
+      "val_pr_auc": 0.95382,
+      "val_acc": 0.888,
+      "val_rec": 0.864,
+      "val_fpr": 0.088,
+      "val_type_acc": 0.892
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.11634,
+      "val_roc_auc": 0.94539,
+      "val_pr_auc": 0.95229,
+      "val_acc": 0.872,
+      "val_rec": 0.848,
+      "val_fpr": 0.104,
+      "val_type_acc": 0.892
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.11151,
+      "val_roc_auc": 0.94093,
+      "val_pr_auc": 0.94744,
+      "val_acc": 0.878,
+      "val_rec": 0.848,
+      "val_fpr": 0.092,
+      "val_type_acc": 0.896
+    }
+  ]
+}

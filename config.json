@@ -1,0 +1,40 @@
+{
+  "schema": "elemusic-voicedetect-v1/1",
+  "model": "elemusic-voicedetect-v1",
+  "architecture": "ElemusicVoiceDetectV1 (2D ResSE + Attentive Multi-Scale Temporal Pooling)",
+  "license": "Apache-2.0",
+  "model_sha256": "0abc38a9defe69b2bf9d4aa16f012ef70a4b06171b4a3fd70229c8972e24ec9c",
+  "model_bytes": 6687524,
+  "params": 1664323,
+  "audio": {
+    "sample_rate": 16000,
+    "window_s": 3.0,
+    "hop_s": 1.0,
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_mels": 64,
+    "frames": 300,
+    "fmin": 60.0,
+    "fmax": 7600.0,
+    "channels": [
+      "spleeter_4stems_vocals_mel_db",
+      "mix_mel_db",
+      "vocals_minus_mix_rel_db"
+    ]
+  },
+  "decision_rule": {
+    "voice_threshold": 0.63,
+    "strong_threshold": 0.92,
+    "min_stem_rel_db": -34.0,
+    "min_stem_dbfs": -45.0
+  },
+  "separator": {
+    "model": "spleeter:4stems-16kHz-mit",
+    "license": "MIT",
+    "index_sha256": "99ea41b3ef9bfbc6a34520409427af5ba7a883173e57ea25d6c487584b891b18",
+    "data_sha256": "3823e0ef50835cca3907c386dc9667a6a9af77b40a20c3ab845a8d6c9592255d"
+  },
+  "github_repository": "https://github.com/eleMusicLabs/elemusic-voicedetect",
+  "huggingface_repository": "https://huggingface.co/elemusic/elemusic-voicedetect-v1"
+}

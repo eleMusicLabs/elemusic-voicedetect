@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elemusic-voicedetect"
+version = "1.0.0"
+description = "Compact 6.38 MiB AudioSet-free PyTorch vocal and speech bleed detector for music mixes (Apache-2.0)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "eleMusic Labs", email = "hello@elemusiclabs.com"}]
+dependencies = ["torch>=2.1", "numpy>=1.24", "huggingface_hub>=0.23"]
+
+[project.urls]
+Homepage = "https://huggingface.co/elemusic/elemusic-voicedetect-v1"
+Repository = "https://github.com/eleMusicLabs/elemusic-voicedetect"
+Studio = "https://elemusic.studio"
+
+[tool.setuptools]
+py-modules = ["voicedetect"]
