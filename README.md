@@ -1,5 +1,6 @@
 # elemusic-voicedetect-v1: Compact Vocal & Speech Bleed Detector for Music Mixes (Apache-2.0)
 
+[![CI](https://github.com/eleMusicLabs/elemusic-voicedetect/actions/workflows/ci.yml/badge.svg)](https://github.com/eleMusicLabs/elemusic-voicedetect/actions/workflows/ci.yml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-eleMusicLabs%2Felemusic--voicedetect-181717?style=flat-square)](https://github.com/eleMusicLabs/elemusic-voicedetect)
 [![Hugging Face Weights](https://img.shields.io/badge/Hugging_Face-elemusic--voicedetect--v1_(6.38_MiB)-f59e0b?style=flat-square)](https://huggingface.co/elemusic/elemusic-voicedetect-v1)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-16a34a?style=flat-square)](LICENSE)

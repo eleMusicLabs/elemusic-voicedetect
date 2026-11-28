@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "elemusic-voicedetect: Compact Vocal & Speech Bleed Detector for Music Mixes"
+message: "If you use this software or model weights in your research, please cite it using the metadata below."
+type: software
+authors:
+  - name: "eleMusic Labs"
+    website: "https://elemusic.studio"
+    email: "hello@elemusiclabs.com"
+repository-code: "https://github.com/eleMusicLabs/elemusic-voicedetect"
+url: "https://huggingface.co/elemusic/elemusic-voicedetect-v1"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-27"
