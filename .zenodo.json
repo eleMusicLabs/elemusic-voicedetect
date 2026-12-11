@@ -1,0 +1,38 @@
+{
+  "title": "elemusic-voicedetect: Compact AudioSet-Free Vocal and Speech Bleed Detector for Music Mixes",
+  "description": "<p>Compact 6.38 MiB, 1.65M-parameter AudioSet-free PyTorch vocal and speech bleed detector for stereo and mono music mixes, released under Apache-2.0 by eleMusic Labs (eleMusic Inc., <a href=\"https://elemusiclabs.com\">https://elemusiclabs.com</a>) and deployed in <a href=\"https://create.elemusiclabs.com\">eleMusic Create</a> and <a href=\"https://elemusic.fm\">eleMusic.fm</a> instrumental quality screening.</p>",
+  "upload_type": "software",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Nelson, Joshua Michael",
+      "affiliation": "eleMusic Inc."
+    }
+  ],
+  "keywords": [
+    "music information retrieval",
+    "vocal detection",
+    "singing voice detection",
+    "audio classification",
+    "pytorch",
+    "clean provenance",
+    "elemusic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://elemusiclabs.com",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://create.elemusiclabs.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://huggingface.co/elemusic/elemusic-voicedetect-v1",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
