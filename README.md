@@ -66,3 +66,12 @@ We gratefully acknowledge the creators of the open datasets and tools used durin
 - **CC0 1.0 Instrumental Sample Libraries:** Versilian Studios Chamber Orchestra 2 Community Edition (`VSCO 2 CE`), Versilian Community Sample Library (`VCSL`), and Karoryfer Samples CC0 instruments.
 
 Released by [eleMusic Labs](https://github.com/eleMusicLabs).
+## Ecosystem & Official Profiles (eleMusic Inc.)
+
+Built by **eleMusic Labs** (**eleMusic Inc.**):
+
+- **eleMusic Labs (R&D & Overview):** [https://elemusiclabs.com](https://elemusiclabs.com)
+- **eleMusic Create (33-Tool Remote MCP Server, `com.elemusiclabs/mcp`):** [https://create.elemusiclabs.com/mcp-setup](https://create.elemusiclabs.com/mcp-setup) | [GitHub (`elemusic-studio-mcp`)](https://github.com/eleMusicLabs/elemusic-studio-mcp)
+- **eleMusic Free MIDI Studio (Browser notation, PDF OMR & MusicXML):** [https://elemusic.studio](https://elemusic.studio)
+- **elemusic.fm (100% Original Streaming Library & 24/7 Genre Radio):** [https://elemusic.fm](https://elemusic.fm)
+- **Official Profiles:** [GitHub (`@eleMusicLabs`)](https://github.com/eleMusicLabs) | [Hugging Face (`@elemusic`)](https://huggingface.co/elemusic) | [LinkedIn (`eleMusic`)](https://www.linkedin.com/company/elemusic)
