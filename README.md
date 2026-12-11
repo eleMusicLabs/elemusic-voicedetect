@@ -1,5 +1,7 @@
 # elemusic-voicedetect-v1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25079222.svg)](https://doi.org/10.5281/zenodo.25079222)
+
 [![CI](https://github.com/eleMusicLabs/elemusic-voicedetect/actions/workflows/ci.yml/badge.svg)](https://github.com/eleMusicLabs/elemusic-voicedetect/actions/workflows/ci.yml)
 [![Hugging Face Weights](https://img.shields.io/badge/Hugging_Face-elemusic--voicedetect--v1-f59e0b?style=flat-square)](https://huggingface.co/elemusic/elemusic-voicedetect-v1)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-16a34a?style=flat-square)](LICENSE)
